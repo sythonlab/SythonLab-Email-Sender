@@ -1,0 +1,22 @@
+Metadata-Version: 2.4
+Name: sythonlab_email_sender
+Version: 0.0.1
+Summary: Sython Lab Email Sender
+Home-page: https://github.com/sythonlab/SythonLab-Email-Sender
+Author: José Angel Alvarez Abraira
+Author-email: sythonlab@gmail.com
+Classifier: Development Status :: 3 - Alpha
+Classifier: Intended Audience :: Developers
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.7
+Classifier: Programming Language :: Python :: 3.8
+Classifier: Programming Language :: Python :: 3.9
+Description-Content-Type: text/markdown
+Requires-Dist: jinja2>=3.1
+Dynamic: author
+Dynamic: author-email
+Dynamic: classifier
+Dynamic: description-content-type
+Dynamic: home-page
+Dynamic: requires-dist
+Dynamic: summary

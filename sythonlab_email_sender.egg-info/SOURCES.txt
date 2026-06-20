@@ -1,0 +1,11 @@
+README.md
+setup.py
+sythonlab_email_sender/__init__.py
+sythonlab_email_sender/emails.py
+sythonlab_email_sender/sender.py
+sythonlab_email_sender.egg-info/PKG-INFO
+sythonlab_email_sender.egg-info/SOURCES.txt
+sythonlab_email_sender.egg-info/dependency_links.txt
+sythonlab_email_sender.egg-info/requires.txt
+sythonlab_email_sender.egg-info/top_level.txt
+tests/test_email_sender.py
